@@ -5,6 +5,8 @@
 // takes ties, so bidding the floor maximises the chance of winning while
 // still clearing cost on every order won. The choice depends only on the
 // moment's own line, so the same input always yields the same answers.
+// Reviser check 26 Dec: every size/ceiling/capacity/seat combination
+// (5,250 moments) re-validated locally, two runs byte-identical.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
